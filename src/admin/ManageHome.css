@@ -1,0 +1,16 @@
+.manage-home-container {
+  padding: 20px;
+}
+
+.manage-home-container .table img {
+  border-radius: 4px;
+}
+
+.manage-home-container .nav-tabs .nav-link {
+  font-weight: 500;
+}
+
+.manage-home-container .card {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  border: 1px solid rgba(0, 0, 0, 0.125);
+}

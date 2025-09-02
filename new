@@ -1,0 +1,104 @@
+canteen-app-frontend/
+├── public/
+│   └── (static assets)
+├── src/
+│   ├── assets/
+│   │   └── (images, fonts, etc.)
+│   ├── components/
+│   │   ├── common/
+│   │   │   ├── Header.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── LoadingSpinner.jsx
+│   │   │   └── Modal.jsx
+│   │   ├── auth/
+│   │   │   ├── LoginForm.jsx
+│   │   │   └── RegisterForm.jsx
+│   │   ├── user/
+│   │   │   ├── MenuItem.jsx
+│   │   │   ├── FoodCategoryFilter.jsx
+│   │   │   ├── Cart.jsx
+│   │   │   ├── OrderHistory.jsx
+│   │   │   └── Profile.jsx
+│   │   └── admin/
+│   │       ├── AdminDashboard.jsx
+│   │       ├── MenuManagement.jsx
+│   │       ├── OrderManagement.jsx
+│   │       ├── UserManagement.jsx
+│   │       └── SalesReport.jsx
+│   ├── pages/
+│   │   ├── HomePage.jsx
+│   │   ├── MenuPage.jsx
+│   │   ├── CartPage.jsx
+│   │   ├── OrderPage.jsx
+│   │   ├── LoginPage.jsx
+│   │   ├── RegisterPage.jsx
+│   │   ├── AdminPage.jsx
+│   │   └── NotFoundPage.jsx
+│   ├── context/
+│   │   ├── AuthContext.jsx
+│   │   └── CartContext.jsx
+│   ├── hooks/
+│   │   └── (custom hooks)
+│   ├── services/
+│   │   ├── api.js
+│   │   ├── authService.js
+│   │   ├── menuService.js
+│   │   ├── orderService.js
+│   │   └── adminService.js
+│   ├── utils/
+│   │   ├── constants.js
+│   │   ├── helpers.js
+│   │   └── validators.js
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── styles/
+│       ├── main.scss
+│       ├── components/
+│       └── pages/
+├── .gitignore
+├── package.json
+├── vite.config.js
+└── README.md
+
+///frontend
+
+canteen-app-backend/
+├── config/
+│   ├── db.js
+│   └── config.js
+├── controllers/
+│   ├── authController.js
+│   ├── menuController.js
+│   ├── orderController.js
+│   └── adminController.js
+├── middlewares/
+│   ├── authMiddleware.js
+│   ├── errorMiddleware.js
+│   └── adminMiddleware.js
+├── models/
+│   ├── User.js
+│   ├── MenuItem.js
+│   ├── Order.js
+│   └── db.relationships.js
+├── routes/
+│   ├── authRoutes.js
+│   ├── menuRoutes.js
+│   ├── orderRoutes.js
+│   ├── adminRoutes.js
+│   └── index.js
+├── services/
+│   ├── authService.js
+│   ├── menuService.js
+│   ├── orderService.js
+│   └── adminService.js
+├── utils/
+│   ├── constants.js
+│   ├── helpers.js
+│   ├── validators.js
+│   └── logger.js
+├── public/
+│   └── uploads/
+├── .gitignore
+├── package.json
+├── server.js
+└── README.md

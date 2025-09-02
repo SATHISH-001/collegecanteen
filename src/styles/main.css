@@ -1,0 +1,26 @@
+/* src/styles/main.css */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Add your custom styles below */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+}
+
+/* Responsive layout adjustments */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 10px;
+  }
+}

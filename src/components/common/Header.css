@@ -1,0 +1,78 @@
+/* Desktop Header */
+.desktop-header {
+  box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+  padding: 0.5rem 0;
+}
+
+/* Mobile Header */
+.mobile-header {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 0.75rem 0;
+}
+
+/* Search Form */
+.search-form {
+  min-width: 300px;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  width: 280px !important;
+}
+
+/* Navigation Links */
+.nav-link {
+  padding: 0.75rem 1rem;
+  color: #333 !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #f0b528 !important;
+  background-color: rgba(240, 181, 40, 0.1);
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  border: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.dropdown-item:active {
+  background-color: #f8f9fa;
+  color: #f0b528;
+}
+
+/* Offcanvas Header */
+.offcanvas-header {
+  border-bottom: 1px solid #eee;
+}
+
+/* Cart Badge */
+.badge {
+  font-size: 0.6rem;
+}
+
+/* Brand Logo */
+.navbar-brand {
+  transition: transform 0.2s;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.02);
+}
+
+/* Buttons */
+.btn-outline-dark:hover {
+  background-color: #f8f9fa;
+}
+
+.btn-warning {
+  background-color: #f0b528;
+  border-color: #f0b528;
+}
+
+.btn-warning:hover {
+  background-color: #e0a91a;
+  border-color: #e0a91a;
+}

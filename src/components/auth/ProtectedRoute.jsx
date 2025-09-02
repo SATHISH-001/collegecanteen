@@ -1,0 +1,29 @@
+import { Navigate } from 'react-router-dom';
+import { Spinner } from 'react-bootstrap';
+import { useAuth } from '../../context/AuthContext';
+
+const ProtectedRoute = ({ children, adminOnly = false }) => {
+  const { user, loading } = useAuth();
+
+  if (loading) {
+    return (
+      <div className="d-flex justify-content-center align-items-center" style={{ height: '50vh' }}>
+        <Spinner animation="border" variant="primary" />
+        <span className="ms-2">Verifying authentication...</span>
+      </div>
+    );
+  }
+
+  if (!user) {
+    // Redirect to admin login for admin routes, regular login for others
+    return adminOnly ? <Navigate to="/admin/login" replace /> : <Navigate to="/login" replace />;
+  }
+
+  if (adminOnly && !user.is_admin) {
+    return <Navigate to="/" replace />;
+  }
+
+  return children;
+};
+
+export default ProtectedRoute;

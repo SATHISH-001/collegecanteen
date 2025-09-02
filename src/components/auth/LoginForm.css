@@ -1,0 +1,28 @@
+/* LoginForm.css */
+.login-container {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Food-themed background pattern (optional) */
+body {
+  background-color: #f8f9fa;
+  background-image: radial-gradient(#ffc10740 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Make the form inputs look like recipe cards */
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #ffc107;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #fd7e14;
+  box-shadow: 0 0 0 0.25rem rgba(253, 126, 20, 0.25);
+}
